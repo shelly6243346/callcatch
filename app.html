@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CallCatch desk · Sample data</title>
+  <meta name="description" content="Sample CallCatch desk for a fictional home-service shop. Missed calls, qualification, a job board, and a week schedule — stored in this browser.">
+  <meta name="theme-color" content="#142033">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="app-body">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div>
+        <a class="brand" href="index.html">
+          <img src="assets/logo.svg" width="36" height="36" alt="">
+          <span class="brand-name">CallCatch</span>
+        </a>
+        <p class="shop-name" id="shop-name">Alder &amp; Co.</p>
+      </div>
+      <nav class="side-nav" aria-label="Desk">
+        <a href="#overview" data-nav="overview">Overview</a>
+        <a href="#inbox" data-nav="inbox">Inbox <span class="count" id="nav-inbox-count">0</span></a>
+        <a href="#pipeline" data-nav="pipeline">Pipeline</a>
+        <a href="#schedule" data-nav="schedule">Schedule</a>
+        <a href="#settings" data-nav="settings">Settings</a>
+      </nav>
+      <p class="side-note">Simulated desk. Rules run in this browser. No texts are sent.</p>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Sample data</p>
+          <h1 id="page-title">Overview</h1>
+        </div>
+        <div class="top-actions">
+          <p id="sim-status" aria-live="polite"></p>
+          <button id="reset-open" class="btn secondary small" type="button">Reset sample data</button>
+          <button id="simulate" class="btn small" type="button">Simulate a missed call</button>
+        </div>
+      </header>
+      <p class="sample-banner" role="note">Sample data. The shop, callers, and revenue are a simulation stored in this browser.</p>
+      <main id="main" class="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <dialog id="confirm-reset" aria-labelledby="reset-title">
+    <form method="dialog">
+      <h2 id="reset-title">Reset sample data?</h2>
+      <p>This restores the fictional shop, the original calls, and the original jobs on this browser. The waitlist on the marketing page stays as it is.</p>
+      <div class="dialog-actions">
+        <button class="btn secondary small" value="cancel">Cancel</button>
+        <button class="btn small" value="reset">Reset sample data</button>
+      </div>
+    </form>
+  </dialog>
+  <noscript><p class="sample-banner">The sample desk needs JavaScript. It still stays on this device.</p></noscript>
+  <script src="js/desk.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
